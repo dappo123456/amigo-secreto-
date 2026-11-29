@@ -1,2 +1,2 @@
 # amigo-secreto-
-Amigo secreto by eso
+Amigo secreto by wsp 
